@@ -52,7 +52,8 @@ CXXFLAGS = $(CDEBUGFLAGS) $(COPTFLAGS) $(CWARNFLAGS)
 
 PERL = perl
 
-PROGRAMS = mdli
+OBJDIR ?= _obj
+PROGRAM = $(OBJDIR)/mdli
 
 TMPSRCS = mdl_builtins.cpp mdl_builtin_types.cpp mdl_builtin_types.h mdl_builtins.h copying.c
 
@@ -60,33 +61,46 @@ CXXSRCS = macros.cpp mdli.cpp mdl_builtins.cpp mdl_builtin_types.cpp mdl_read.cp
 
 CSRCS = mdl_strbuf.c copying.c
 
-OBJS = $(CXXSRCS:.cpp=.o) $(CSRCS:.c=.o)
+OBJS = $(addprefix $(OBJDIR)/,$(CXXSRCS:.cpp=.o) $(CSRCS:.c=.o))
 
-mdli: $(OBJS)
+$(PROGRAM): $(OBJS)
 	$(CXX) $(CXXFLAGS) -o $@ $^ $(LIBS)
+
+$(OBJDIR)/%.o: %.cpp
+	@mkdir -p $(OBJDIR)
+	$(CXX) $(CXXFLAGS) -c -o $@ $<
+
+$(OBJDIR)/%.o: %.c
+	@mkdir -p $(OBJDIR)
+	$(CC) $(CFLAGS) -c -o $@ $<
 
 copying.c: COPYING
 	awk 'BEGIN { print "const char copying [] = " } /END OF TERMS AND CONDITIONS/ { nextfile } { gsub("\"", "\\\"", $$0); print "\"" $$0 "\\n\""  } END { print ";" }'  < COPYING > copying.c
 
-mdl_builtins.o: mdl_builtins.h
+$(OBJDIR)/mdl_builtins.o: mdl_builtins.h
 
 mdl_builtins.cpp: macros.cpp
 	$(PERL) find_builtins.pl $(@:.cpp=.h) < $< > $@	
 
-mdl_builtin_types.o: mdl_builtin_types.h
+$(OBJDIR)/mdl_builtin_types.o: mdl_builtin_types.h
 mdl_builtin_types.h: mdl_builtin_types.cpp ;
 mdl_builtins.h: mdl_builtins.cpp ;
 
 mdl_builtin_types.cpp: macros.hpp mdl_builtins.h
 	$(PERL) make_types.pl $(@:.cpp=.h) < $< > $@	
 
-macros.o: mdl_builtin_types.h mdl_builtins.h mdl_internal_defs.h
-mdl_output.o: mdl_builtin_types.h mdl_builtins.h mdl_internal_defs.h
-mdl_read.o: mdl_builtin_types.h mdl_builtins.h mdl_internal_defs.h
-mdl_binary_io.o: mdl_builtin_types.h mdl_builtins.h mdl_internal_defs.h
+$(OBJDIR)/macros.o: mdl_builtin_types.h mdl_builtins.h mdl_internal_defs.h
+$(OBJDIR)/mdl_output.o: mdl_builtin_types.h mdl_builtins.h mdl_internal_defs.h
+$(OBJDIR)/mdl_read.o: mdl_builtin_types.h mdl_builtins.h mdl_internal_defs.h
+$(OBJDIR)/mdl_binary_io.o: mdl_builtin_types.h mdl_builtins.h mdl_internal_defs.h
 
 clean: 
-	rm -f *.o *~ $(PROGRAMS)
+	rm -rf $(OBJDIR)
+	rm -f *.o mdli *~
 
 extraclean: clean
 	rm -f $(TMPSRCS)
+
+.DEFAULT_GOAL := $(PROGRAM)
+
+.PHONY: clean extraclean
