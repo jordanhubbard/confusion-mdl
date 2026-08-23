@@ -8,6 +8,7 @@
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
+#include <unistd.h>
 #include "gc_stub.h"
 #include "macros.hpp"
 #include "mdl_internal_defs.h"
@@ -71,17 +72,12 @@ int mdl_start_game(const char* game_dir, const char* restore_file) {
     // Initialize the interpreter (sets up built-in table, types, etc.)
     mdl_interp_init_wasm();
 
-    // Change to game directory in virtual file system
-    if (game_dir && game_dir[0] != '\0') {
-        EM_ASM({
-            if (typeof Module !== 'undefined' && Module.FS) {
-                try {
-                    Module.FS.chdir(UTF8ToString($0));
-                } catch(e) {
-                    console.error('Failed to change directory:', e);
-                }
-            }
-        }, game_dir);
+    // Change to game directory in the virtual file system.
+    if (game_dir && game_dir[0] != '\0' && chdir(game_dir) != 0) {
+        char buf[512];
+        snprintf(buf, sizeof(buf), "Could not open game directory: %s", game_dir);
+        set_last_error(buf);
+        return -1;
     }
 
     // Save file is REQUIRED to bootstrap the game
@@ -96,24 +92,6 @@ int mdl_start_game(const char* game_dir, const char* restore_file) {
         snprintf(buf, sizeof(buf), "Could not open save file: %s", restore_file);
         set_last_error(buf);
         return -1;
-    }
-
-    mdl_toplevel(restorefile);
-    return 0;
-}
-
-// Main entry point (for compatibility)
-EMSCRIPTEN_KEEPALIVE
-int main_wasm(int argc, char** argv) {
-    mdl_interp_init_wasm();
-
-    FILE* restorefile = NULL;
-    if (argc > 2 && strcmp(argv[1], "-r") == 0) {
-        restorefile = fopen(argv[2], "rb");
-        if (!restorefile) {
-            printf("Couldn't open restore file: %s\n", argv[2]);
-            return -1;
-        }
     }
 
     mdl_toplevel(restorefile);
