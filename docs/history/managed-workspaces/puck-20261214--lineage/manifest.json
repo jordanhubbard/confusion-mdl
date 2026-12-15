@@ -1,0 +1,427 @@
+{
+  "format": 1,
+  "purpose": "Exact recovery data for quiescent managed workspaces; no implementation integration claim",
+  "host": "puck",
+  "repository": "jordanhubbard/confusion-mdl",
+  "bundle_sha256": "e31800e764577b6d01eb8ddae343e7309c1db91586f574044627a1ad3ccaee9b",
+  "contexts": [
+    {
+      "identity": "f04d830b4040",
+      "head": "03de37747d116131a621dfe8483b79ad4f60fe84",
+      "index_sha256": "a13a581ab62b35b37a3d053cd5eb162cedb2b7d5b7f834fcb0986f595ccb7ff6",
+      "index_tree": "edfaf5492eac4900857514d35b3a95d7f4e35b74",
+      "working_tree": "cc9b603fe5a390c5c627e47474badb2680974a58",
+      "status_z": "?? litai/operator-notes.md\u0000",
+      "head_publicly_retained": false,
+      "index_public_commit": "359f0c035024cc5c26a67699d4139a06960c1dee",
+      "working_public_commit": null,
+      "files": [
+        {
+          "path": "litai/operator-notes.md",
+          "mode": "100644",
+          "blob": "3ca5b2fb144c107664fa3eabb2899befc6d85d5a",
+          "sha256": "606963a05d186463a03dd3e2c5c5cff2f0846d50f86c09f683093524943ba6b5",
+          "size": 17
+        }
+      ],
+      "deleted": [],
+      "working_recovery_commit": "aa3abdf29a646896c0951915a799dbb948051ff9",
+      "local_refs": [
+        {
+          "ref": "refs/heads/master",
+          "oid": "03de37747d116131a621dfe8483b79ad4f60fe84",
+          "publicly_retained": false,
+          "recovery_ref": "refs/recovery/puck/f04d830b4040/local/49c8f7d5c7458bae"
+        }
+      ]
+    },
+    {
+      "identity": "6c99dbdabd34",
+      "head": "8a51b28c84f37135546fb81f692a27648b61ab39",
+      "index_sha256": "da28a7569400421616361f3287e966407b8547190b0a159d3688402e11a30a79",
+      "index_tree": "edfaf5492eac4900857514d35b3a95d7f4e35b74",
+      "working_tree": "47631608eba33edd3a505ed99687a4ca42bd8496",
+      "status_z": "?? litai/.litai-locks/9fdb306bf1d9f2bc077542d0c8be3fbafd40e795c69e74e47690300956e41c0e/lifecycle.lock\u0000",
+      "head_publicly_retained": false,
+      "index_public_commit": "359f0c035024cc5c26a67699d4139a06960c1dee",
+      "working_public_commit": null,
+      "files": [
+        {
+          "path": "litai/.litai-locks/9fdb306bf1d9f2bc077542d0c8be3fbafd40e795c69e74e47690300956e41c0e/lifecycle.lock",
+          "mode": "100644",
+          "blob": "f76dd238ade08917e6712764a16a22005a50573d",
+          "sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+          "size": 1
+        }
+      ],
+      "deleted": [],
+      "working_recovery_commit": "e1e666ed6dc686225cbdcda00ee67f76cd7925e3",
+      "local_refs": [
+        {
+          "ref": "refs/heads/master",
+          "oid": "8a51b28c84f37135546fb81f692a27648b61ab39",
+          "publicly_retained": false,
+          "recovery_ref": "refs/recovery/puck/6c99dbdabd34/local/49c8f7d5c7458bae"
+        }
+      ]
+    },
+    {
+      "identity": "a017cfdcbc73",
+      "head": "359f0c035024cc5c26a67699d4139a06960c1dee",
+      "index_sha256": "e6eb228f841efa3f907beebd030aca1b4fb00365d89510ee52d23220c884d88b",
+      "index_tree": "edfaf5492eac4900857514d35b3a95d7f4e35b74",
+      "working_tree": "7efefdc1f7fc6e5d07bc98fb1861a51cfaadd3b5",
+      "status_z": "?? litai/.gitignore\u0000?? litai/.literate/bootstrap.json\u0000?? litai/.literate/conversion-authority.json\u0000?? litai/.literate/conversion-authority.lock\u0000?? litai/.literate/initialization-baseline.json\u0000?? litai/.literate/initialization-origin.json\u0000?? litai/.literate/original-adoption.json\u0000?? litai/.literate/repository-lineage.json\u0000?? litai/.literate/repository-lineage.lock\u0000?? litai/.literate/repository-parent.json\u0000?? litai/.literate/update-bases.json\u0000?? litai/SKILL.md\u0000?? litai/docs/adoption.md\u0000?? litai/docs/authority.md\u0000?? litai/literate.project.json\u0000",
+      "head_publicly_retained": true,
+      "index_public_commit": "359f0c035024cc5c26a67699d4139a06960c1dee",
+      "working_public_commit": null,
+      "files": [
+        {
+          "path": "litai/.gitignore",
+          "mode": "100644",
+          "blob": "99787e389ff259537799f84e75ca1295ba04ca44",
+          "sha256": "acb99bba03adc4b1ba5e90533f7952805cacc9ae1d3d4a52d351c50970bbfca7",
+          "size": 59
+        },
+        {
+          "path": "litai/.literate/bootstrap.json",
+          "mode": "100644",
+          "blob": "32566a7bc91f0237a82517c3826b2c5244bc0363",
+          "sha256": "e2c78afba2aec5f9dfec80536e8dc19483d3702a27c102dfabdb43bf7534e081",
+          "size": 260
+        },
+        {
+          "path": "litai/.literate/conversion-authority.json",
+          "mode": "100644",
+          "blob": "4cb29b6d4de3bb24d404e0667f293e10f068f178",
+          "sha256": "3055b60602eb22cf1936aa3197bb66feaaa58adb3443f7ba2575bbcf6a68ba8b",
+          "size": 267
+        },
+        {
+          "path": "litai/.literate/conversion-authority.lock",
+          "mode": "100644",
+          "blob": "f76dd238ade08917e6712764a16a22005a50573d",
+          "sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+          "size": 1
+        },
+        {
+          "path": "litai/.literate/initialization-baseline.json",
+          "mode": "100644",
+          "blob": "0cc0f699b57a42f293a0b30ff53519a788f68873",
+          "sha256": "75fadf5a0db53307132231db9698e65bdf86187a80abfd2030e9abd74797e691",
+          "size": 4418
+        },
+        {
+          "path": "litai/.literate/initialization-origin.json",
+          "mode": "100644",
+          "blob": "a96e3e0585b522f0cd495f79b3b36e1a6a615a66",
+          "sha256": "365effa385f5c8cece11ea8d7dd2466f3684d56be5705b72df151dba33174e11",
+          "size": 256
+        },
+        {
+          "path": "litai/.literate/original-adoption.json",
+          "mode": "100644",
+          "blob": "342246535d964430343a08bc4e88184b1fc94904",
+          "sha256": "4e64c4ca534e62fb07204c1bbf9d9c596c97dbcca229814f5d9f6c112131703d",
+          "size": 406
+        },
+        {
+          "path": "litai/.literate/repository-lineage.json",
+          "mode": "100644",
+          "blob": "1416231bc9842c518d369aa1fd973dbd91f441ad",
+          "sha256": "f0b8b18d5791b89c0b64d88b8c21697c2ebda062243b937b2160caee632f11a0",
+          "size": 235
+        },
+        {
+          "path": "litai/.literate/repository-lineage.lock",
+          "mode": "100644",
+          "blob": "f76dd238ade08917e6712764a16a22005a50573d",
+          "sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+          "size": 1
+        },
+        {
+          "path": "litai/.literate/repository-parent.json",
+          "mode": "100644",
+          "blob": "e3446db5112d26f583fb4a10d42ddbb15734679a",
+          "sha256": "91b6812613ba04bd6937f884625f378a63f6d8ebe2a8a410b59ddda4684c60d7",
+          "size": 107
+        },
+        {
+          "path": "litai/.literate/update-bases.json",
+          "mode": "100644",
+          "blob": "bc1d9017f7b5b2c3e8ad9f7a1a753310543b5f24",
+          "sha256": "e5b8ad85ec0497cd2e8251b4c7b4400be532d2c0254b62edf500447040467217",
+          "size": 2211
+        },
+        {
+          "path": "litai/SKILL.md",
+          "mode": "100644",
+          "blob": "258cf67ece42176189abfb349bb88e33fdd273b7",
+          "sha256": "fbbca44735d075cc2a937dd48de737d24351c815ba79c5030e70b5213fbe73d2",
+          "size": 353
+        },
+        {
+          "path": "litai/docs/adoption.md",
+          "mode": "100644",
+          "blob": "b93e87f3f23cd1a23385e1e29b5e66efb809c69e",
+          "sha256": "e89b7bce9f030007f63ce4099d93bbf70838341caa813505f1397ccb38b0b07f",
+          "size": 743
+        },
+        {
+          "path": "litai/docs/authority.md",
+          "mode": "100644",
+          "blob": "03d98aa5a9b1ad8abdf4a2b16804251fd1358530",
+          "sha256": "e12362c8cb7b6161a70ec781c927a1abc5d6082c5637e00e36ab13159b34a9f9",
+          "size": 139
+        },
+        {
+          "path": "litai/literate.project.json",
+          "mode": "100644",
+          "blob": "14086f68f06bbd48c303e94ab84587cd529b5b24",
+          "sha256": "1800d4f432f00aa8bb554395b987a63f5716d80a2c9e79ba93047640fb4128ba",
+          "size": 1512
+        }
+      ],
+      "deleted": [],
+      "working_recovery_commit": "ee17201b713612c8908399c2e0af412e7c698afd",
+      "local_refs": [
+        {
+          "ref": "refs/heads/master",
+          "oid": "8a51b28c84f37135546fb81f692a27648b61ab39",
+          "publicly_retained": false,
+          "recovery_ref": "refs/recovery/puck/a017cfdcbc73/local/49c8f7d5c7458bae"
+        }
+      ]
+    },
+    {
+      "identity": "c6a64f93d627",
+      "head": "21a23d7cf7f218bfb759a931d568cb8f33986738",
+      "index_sha256": "58ee6833558720b1ebd5f8bc3db02e5b267533a38b7e8b2113665be9735292e2",
+      "index_tree": "edfaf5492eac4900857514d35b3a95d7f4e35b74",
+      "working_tree": "65b597fb6eb50752fdafbe2308f83872a0d28f4a",
+      "status_z": "?? litai/.gitignore\u0000?? litai/.literate/bootstrap.json\u0000?? litai/.literate/conversion-authority.json\u0000?? litai/.literate/conversion-authority.lock\u0000?? litai/.literate/initialization-baseline.json\u0000?? litai/.literate/initialization-origin.json\u0000?? litai/.literate/original-adoption.json\u0000?? litai/.literate/repository-lineage.json\u0000?? litai/.literate/repository-lineage.lock\u0000?? litai/.literate/repository-parent.json\u0000?? litai/.literate/update-bases.json\u0000?? litai/SKILL.md\u0000?? litai/docs/adoption.md\u0000?? litai/docs/authority.md\u0000?? litai/literate.project.json\u0000",
+      "head_publicly_retained": false,
+      "index_public_commit": "359f0c035024cc5c26a67699d4139a06960c1dee",
+      "working_public_commit": null,
+      "files": [
+        {
+          "path": "litai/.gitignore",
+          "mode": "100644",
+          "blob": "99787e389ff259537799f84e75ca1295ba04ca44",
+          "sha256": "acb99bba03adc4b1ba5e90533f7952805cacc9ae1d3d4a52d351c50970bbfca7",
+          "size": 59
+        },
+        {
+          "path": "litai/.literate/bootstrap.json",
+          "mode": "100644",
+          "blob": "c5447ee7b5971ce435cb3cf222a9b4e98debd9fa",
+          "sha256": "127564209984b895d1ccffee0117daa01309c66e1d09cf6bcb72f87870770d0e",
+          "size": 260
+        },
+        {
+          "path": "litai/.literate/conversion-authority.json",
+          "mode": "100644",
+          "blob": "2a1608e7187ede41ec20b0117b0cb88197597530",
+          "sha256": "71bacb8c5162a3744f2c53926cbb6a65a7827a4ad802a0b75ef5857f00478c34",
+          "size": 268
+        },
+        {
+          "path": "litai/.literate/conversion-authority.lock",
+          "mode": "100644",
+          "blob": "f76dd238ade08917e6712764a16a22005a50573d",
+          "sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+          "size": 1
+        },
+        {
+          "path": "litai/.literate/initialization-baseline.json",
+          "mode": "100644",
+          "blob": "4dd2463c3f861ee74012f6a9d94355011ef6bdf5",
+          "sha256": "0779fbc3b629342a2b49d7ed66eba2f5f70b05b44972cd08e7f60589f2095429",
+          "size": 4418
+        },
+        {
+          "path": "litai/.literate/initialization-origin.json",
+          "mode": "100644",
+          "blob": "a96e3e0585b522f0cd495f79b3b36e1a6a615a66",
+          "sha256": "365effa385f5c8cece11ea8d7dd2466f3684d56be5705b72df151dba33174e11",
+          "size": 256
+        },
+        {
+          "path": "litai/.literate/original-adoption.json",
+          "mode": "100644",
+          "blob": "0adc524762c2aa826994f847f76eab10a8558f1e",
+          "sha256": "424e87e572645a73fb85cc091653de3e4fa7cdd22f617e6b8fbf54c7a05c3016",
+          "size": 407
+        },
+        {
+          "path": "litai/.literate/repository-lineage.json",
+          "mode": "100644",
+          "blob": "1416231bc9842c518d369aa1fd973dbd91f441ad",
+          "sha256": "f0b8b18d5791b89c0b64d88b8c21697c2ebda062243b937b2160caee632f11a0",
+          "size": 235
+        },
+        {
+          "path": "litai/.literate/repository-lineage.lock",
+          "mode": "100644",
+          "blob": "f76dd238ade08917e6712764a16a22005a50573d",
+          "sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+          "size": 1
+        },
+        {
+          "path": "litai/.literate/repository-parent.json",
+          "mode": "100644",
+          "blob": "e3446db5112d26f583fb4a10d42ddbb15734679a",
+          "sha256": "91b6812613ba04bd6937f884625f378a63f6d8ebe2a8a410b59ddda4684c60d7",
+          "size": 107
+        },
+        {
+          "path": "litai/.literate/update-bases.json",
+          "mode": "100644",
+          "blob": "bc1d9017f7b5b2c3e8ad9f7a1a753310543b5f24",
+          "sha256": "e5b8ad85ec0497cd2e8251b4c7b4400be532d2c0254b62edf500447040467217",
+          "size": 2211
+        },
+        {
+          "path": "litai/SKILL.md",
+          "mode": "100644",
+          "blob": "258cf67ece42176189abfb349bb88e33fdd273b7",
+          "sha256": "fbbca44735d075cc2a937dd48de737d24351c815ba79c5030e70b5213fbe73d2",
+          "size": 353
+        },
+        {
+          "path": "litai/docs/adoption.md",
+          "mode": "100644",
+          "blob": "b93e87f3f23cd1a23385e1e29b5e66efb809c69e",
+          "sha256": "e89b7bce9f030007f63ce4099d93bbf70838341caa813505f1397ccb38b0b07f",
+          "size": 743
+        },
+        {
+          "path": "litai/docs/authority.md",
+          "mode": "100644",
+          "blob": "82317d6c55351edc5454510b63d45a0c54b9de54",
+          "sha256": "dcbb8d70629a5b7b22196430a3401fb7ea2d09548d0971bae7a1285b0464141a",
+          "size": 139
+        },
+        {
+          "path": "litai/literate.project.json",
+          "mode": "100644",
+          "blob": "bcb2260c8f51eab216a0a61241ad46ee04200f01",
+          "sha256": "6809bada55118eb22b1415d2e1422ad998b40da35e749c7dc0573b10d468abbe",
+          "size": 1513
+        }
+      ],
+      "deleted": [],
+      "working_recovery_commit": "f834660392cd4d30dc50175b44808480fae2c73a",
+      "local_refs": [
+        {
+          "ref": "refs/heads/master",
+          "oid": "8a51b28c84f37135546fb81f692a27648b61ab39",
+          "publicly_retained": false,
+          "recovery_ref": "refs/recovery/puck/c6a64f93d627/local/49c8f7d5c7458bae"
+        }
+      ]
+    },
+    {
+      "identity": "c7d2011812b8",
+      "head": "03de37747d116131a621dfe8483b79ad4f60fe84",
+      "index_sha256": "40c2da466a39bca8d17fe9ff8c9156729177ddab0485de11ed4353512599eac8",
+      "index_tree": "edfaf5492eac4900857514d35b3a95d7f4e35b74",
+      "working_tree": "edfaf5492eac4900857514d35b3a95d7f4e35b74",
+      "status_z": "",
+      "head_publicly_retained": false,
+      "index_public_commit": "359f0c035024cc5c26a67699d4139a06960c1dee",
+      "working_public_commit": "359f0c035024cc5c26a67699d4139a06960c1dee",
+      "files": [],
+      "deleted": [],
+      "local_refs": [
+        {
+          "ref": "refs/heads/master",
+          "oid": "03de37747d116131a621dfe8483b79ad4f60fe84",
+          "publicly_retained": false,
+          "recovery_ref": "refs/recovery/puck/c7d2011812b8/local/49c8f7d5c7458bae"
+        }
+      ]
+    },
+    {
+      "identity": "edec7edbfbe8",
+      "head": "03de37747d116131a621dfe8483b79ad4f60fe84",
+      "index_sha256": "099c25464a701d20c3f81b53b39d9d666c9abbdaea25eb4e2e27e095744d306a",
+      "index_tree": "edfaf5492eac4900857514d35b3a95d7f4e35b74",
+      "working_tree": "893783bf8098c655e370dae1b8f8b658c3499da4",
+      "status_z": "?? litai/.litai-locks/9ca8e7dd5bdf6754df58daf9e11dcf524eec5bb4d742f016a8541771421fb18e/lifecycle.lock\u0000",
+      "head_publicly_retained": false,
+      "index_public_commit": "359f0c035024cc5c26a67699d4139a06960c1dee",
+      "working_public_commit": null,
+      "files": [
+        {
+          "path": "litai/.litai-locks/9ca8e7dd5bdf6754df58daf9e11dcf524eec5bb4d742f016a8541771421fb18e/lifecycle.lock",
+          "mode": "100644",
+          "blob": "f76dd238ade08917e6712764a16a22005a50573d",
+          "sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+          "size": 1
+        }
+      ],
+      "deleted": [],
+      "working_recovery_commit": "9026ff1dc0baac957545bd60ce6468f1fabb137f",
+      "local_refs": [
+        {
+          "ref": "refs/heads/master",
+          "oid": "03de37747d116131a621dfe8483b79ad4f60fe84",
+          "publicly_retained": false,
+          "recovery_ref": "refs/recovery/puck/edec7edbfbe8/local/49c8f7d5c7458bae"
+        }
+      ]
+    },
+    {
+      "identity": "bf55d35a76d6",
+      "head": "03de37747d116131a621dfe8483b79ad4f60fe84",
+      "index_sha256": "c1ff2cd96fc3217db65aa58e40307a9a5a71e0d326cbff4e57cd0745f9271d77",
+      "index_tree": "edfaf5492eac4900857514d35b3a95d7f4e35b74",
+      "working_tree": "893783bf8098c655e370dae1b8f8b658c3499da4",
+      "status_z": "?? litai/.litai-locks/9ca8e7dd5bdf6754df58daf9e11dcf524eec5bb4d742f016a8541771421fb18e/lifecycle.lock\u0000",
+      "head_publicly_retained": false,
+      "index_public_commit": "359f0c035024cc5c26a67699d4139a06960c1dee",
+      "working_public_commit": null,
+      "files": [
+        {
+          "path": "litai/.litai-locks/9ca8e7dd5bdf6754df58daf9e11dcf524eec5bb4d742f016a8541771421fb18e/lifecycle.lock",
+          "mode": "100644",
+          "blob": "f76dd238ade08917e6712764a16a22005a50573d",
+          "sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+          "size": 1
+        }
+      ],
+      "deleted": [],
+      "working_recovery_commit": "5f29d39e3495d14b1db8dc4993acb85cf0989c7e",
+      "local_refs": [
+        {
+          "ref": "refs/heads/master",
+          "oid": "03de37747d116131a621dfe8483b79ad4f60fe84",
+          "publicly_retained": false,
+          "recovery_ref": "refs/recovery/puck/bf55d35a76d6/local/49c8f7d5c7458bae"
+        }
+      ]
+    }
+  ],
+  "new_refs": [
+    "refs/recovery/puck/f04d830b4040/original-head",
+    "refs/recovery/puck/f04d830b4040/working",
+    "refs/recovery/puck/6c99dbdabd34/original-head",
+    "refs/recovery/puck/6c99dbdabd34/working",
+    "refs/recovery/puck/a017cfdcbc73/working",
+    "refs/recovery/puck/c6a64f93d627/original-head",
+    "refs/recovery/puck/c6a64f93d627/working",
+    "refs/recovery/puck/c7d2011812b8/original-head",
+    "refs/recovery/puck/edec7edbfbe8/original-head",
+    "refs/recovery/puck/edec7edbfbe8/working",
+    "refs/recovery/puck/bf55d35a76d6/original-head",
+    "refs/recovery/puck/bf55d35a76d6/working",
+    "refs/recovery/puck/f04d830b4040/local/49c8f7d5c7458bae",
+    "refs/recovery/puck/6c99dbdabd34/local/49c8f7d5c7458bae",
+    "refs/recovery/puck/a017cfdcbc73/local/49c8f7d5c7458bae",
+    "refs/recovery/puck/c6a64f93d627/local/49c8f7d5c7458bae",
+    "refs/recovery/puck/c7d2011812b8/local/49c8f7d5c7458bae",
+    "refs/recovery/puck/edec7edbfbe8/local/49c8f7d5c7458bae",
+    "refs/recovery/puck/bf55d35a76d6/local/49c8f7d5c7458bae"
+  ]
+}
